@@ -21,9 +21,22 @@ body {
     background-color: var(--white);
 }
 
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    border: 0;
+    padding: 0;
+
+    white-space: nowrap;
+    clip-path: inset(100%);
+    clip: rect(0 0 0 0);
+    overflow: hidden;
+}
+
 h1, h2, h3, h4, h5, h6, p { 
-    margin:-top 0;
-    margin-bottom: 0;
+    margin: 0;
 }
 
 ul, ol {
@@ -55,6 +68,9 @@ img {
     margin-left: auto;
 }
 /* header */
+.header-page {
+    border-bottom: 1px solid var(--cornflower);
+}
 .header-container {
     display: flex;
     align-items: center;
@@ -244,6 +260,19 @@ img {
 /* footer */
 .footer {
     background-color: var(--navy-blue);
+    padding: 100px 0;
+    border: 1px solid tomato;
+}
+
+.footer-logo {
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 117%;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--iris);
+    margin-bottom: 16px;
 }
 
 .footer-logo-light {
@@ -251,6 +280,8 @@ img {
 }
 
 .footer-text {
+    display: block;
+    width: 264px;
     line-height: 1.5;
     letter-spacing: 0.02em;
     color: var(--cloud);
