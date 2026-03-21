@@ -21,6 +21,11 @@ body {
     background-color: var(--white);
 }
 
+section {
+    padding-top: 120px;
+    padding-bottom: 120px;
+}
+
 .visually-hidden {
     position: absolute;
     width: 1px;
@@ -111,7 +116,7 @@ img {
 .nav-list {
     display: flex;
     align-items: center;
-    gap: 40px;
+    column-gap: 40px;
 }
 
 .nav-link {
@@ -185,12 +190,27 @@ img {
 }
 
 /* advantages */
+.advantages {
+    border: 1px solid tomato;
+}
+
 .advantages-title {
     font-weight: 500;
     font-size: 20px;
     line-height: 1.2;
     letter-spacing: 0.02em;
     color: var(--navy-blue);
+    margin-bottom: 8px;
+}
+
+.advantages-list {
+    display: flex;
+    align-items: center;
+    column-gap: 24px;
+}
+
+.advantages-item {
+    width: calc((100% - 3 * 24px) / 4);
 }
 
 .advantages-text {
